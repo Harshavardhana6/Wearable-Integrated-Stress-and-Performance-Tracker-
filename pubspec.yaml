@@ -1,0 +1,28 @@
+name: stress_app
+description: "student stress and performance"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  table_calendar: ^3.0.9
+  flip_panel_plus: ^1.0.0+3
+  flutter_flip_flap: ^0.4.2
+  http: ^0.13.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/stress_summary.json
+    - assets/synthetic_day.json
+
